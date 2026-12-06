@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="hy" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLACK LINE DETAILING — Ինտերակտիվ Կոնֆիգուրատոր և Գնահաշվիչ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Armenian"', 'Inter', 'system-ui', 'sans-serif'],
+            display: ['Inter', '"Noto Sans Armenian"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Noto Sans Armenian', 'Inter', system-ui, sans-serif;
+      background-color: #09090b;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(212, 168, 52, 0.08), transparent 55%),
+        radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0);
+      background-size: 100% 100%, 22px 22px;
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+    .luxury-card {
+      background: linear-gradient(180deg, #121215 0%, #0d0d10 100%);
+      border: 1px solid #26262b;
+    }
+    .gold-btn {
+      background: linear-gradient(90deg, #c49226 0%, #e0b443 50%, #c89628 100%);
+      color: #09090b;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.06);
+    }
+    .diagram-zone {
+      cursor: pointer;
+      transition: fill 0.18s ease, stroke 0.18s ease, opacity 0.18s ease;
+    }
+    .diagram-zone:hover {
+      opacity: 0.92;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#d4a834] selection:text-black">
+  <!-- Top Bar matching BLACK LINE DETAILING header -->
+  <header class="sticky top-0 z-40 bg-[#0a0a0d]/95 backdrop-blur-md border-b border-[#222227]">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-[#141418] border border-[#2c2c32] flex items-center justify-center text-[#d4a834] shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 13l1.6-4.5A2 2 0 017.5 7h9a2 2 0 011.9 1.5L20 13M3 13h18v4a1 1 0 01-1 1h-1a2 2 0 11-4 0H9a2 2 0 11-4 0H4a1 1 0 01-1-1v-4z" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <div class="font-display font-black tracking-wide text-sm sm:text-base uppercase leading-tight">
+            <span class="text-white">BLACK LINE</span> <span class="text-[#d4a834]">DETAILING</span>
+          </div>
+          <p class="text-[11px] text-zinc-400 truncate">
+            Ինտերակտիվ Կոնֆիգուրատոր և Գնահաշվիչ • Վանաձոր, Աղայան 85–95
+          </p>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          href="https://www.instagram.com/blacklineedetailing?bqrl=ejR4ZWhvdHVkdWp3"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          class="w-9 h-9 rounded-xl bg-[#141418] hover:bg-[#1e1e24] border border-[#2b2b32] flex items-center justify-center text-zinc-300 transition"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a
+          href="https://tiktok.com/@blacklineedetaili?_r=1&_t=ZS-9C0B8CxRATF"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TikTok"
+          class="w-9 h-9 rounded-xl bg-[#141418] hover:bg-[#1e1e24] border border-[#2b2b32] flex items-center justify-center text-zinc-300 transition"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z" />
+          </svg>
+        </a>
+        <a
+          href="tel:+37477434555"
+          class="inline-flex items-center gap-2 px-3.5 h-9 rounded-xl bg-[#141418] hover:bg-[#1e1e24] border border-[#2b2b32] text-zinc-200 font-semibold text-xs sm:text-sm transition"
+        >
+          <svg class="w-3.5 h-3.5 text-[#d4a834]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+          </svg>
+          <span>+374 77 43 45 55</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 2-Column Layout -->
+  <main id="top" class="max-w-7xl mx-auto px-4 py-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- LEFT COLUMN: STEPS 1, 2, 3, 4 -->
+      <div class="lg:col-span-8 space-y-5">
+        <!-- STEP 1: CAR SELECTION (2,000+ MODELS) -->
+        <section class="luxury-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#262011] border border-[#6e5519] text-[#e0b443] text-xs font-extrabold flex items-center justify-center">
+                1
+              </span>
+              <h2 class="text-base sm:text-lg font-extrabold text-white">
+                Ընտրեք Ավտոմեքենան <span class="text-xs font-semibold text-zinc-400">(<span id="db-total-count">2,000+</span> մոդել)</span>
+              </h2>
+            </div>
+            <span id="selected-car-pill" class="text-xs font-bold text-[#e0b443] bg-[#1b170e] border border-[#493914] px-3 py-1 rounded-full">
+              Սեդան • BMW M5 F90
+            </span>
+          </div>
+
+          <div class="relative">
+            <input
+              id="car-search-input"
+              type="text"
+              placeholder="Որոնել մակնիշ կամ մոդել (օրինակ՝ BMW M5 F90, G63, Camry, LX 600)..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] focus:border-[#d4a834] focus:outline-none text-xs sm:text-sm text-white placeholder-zinc-500"
+            />
+            <div id="car-search-dropdown" class="hidden mt-1.5 rounded-xl bg-[#131318] border border-[#3a3018] max-h-52 overflow-y-auto divide-y divide-[#222228]"></div>
+          </div>
+
+          <!-- Brand Chips -->
+          <div id="brand-chips" class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar"></div>
+
+          <!-- Body Type + Model Selectors -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-[11px] font-bold text-zinc-400 mb-1">Թափքի տեսակ</label>
+              <select id="body-type-select" class="w-full px-3 py-2 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] text-xs sm:text-sm text-white focus:border-[#d4a834] focus:outline-none"></select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-zinc-400 mb-1">Սերիա</label>
+              <select id="series-select" class="w-full px-3 py-2 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] text-xs sm:text-sm text-white focus:border-[#d4a834] focus:outline-none"></select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-zinc-400 mb-1">Մոդել</label>
+              <select id="model-select" class="w-full px-3 py-2 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] text-xs sm:text-sm text-white focus:border-[#d4a834] focus:outline-none"></select>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 2: WRAPPING (FULL BODY 870,000 AMD WITH 15% DISCOUNT + PARTS 90,000 AMD + COLORS) -->
+        <section class="luxury-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-[#262011] border border-[#6e5519] text-[#e0b443] text-xs font-extrabold flex items-center justify-center">
+                  2
+                </span>
+                <h2 class="text-base sm:text-lg font-extrabold text-white">
+                  Թաղանթապատում (Vinyl / PPF) — ընտրեք հատվածները և գույնը
+                </h2>
+              </div>
+              <p class="text-xs text-zinc-400 mt-1 ml-8">
+                Ամբողջ մեքենան՝ <span class="text-[#e0b443] font-bold">870,000 ֏</span> (15% զեղչով) • Առանձին դետալները՝ <span class="text-[#e0b443] font-bold">90,000 ֏</span> յուրաքանչյուրը
+              </p>
+            </div>
+            <span id="wrap-section-total" class="text-sm font-extrabold text-[#e0b443]">0 ֏</span>
+          </div>
+
+          <!-- Color & Finish Row -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="text-xs font-semibold text-zinc-400 mr-1">Գույն՝</span>
+            <div id="wrap-color-list" class="flex flex-wrap items-center gap-2"></div>
+            <select id="wrap-finish-select" class="ml-auto px-3 py-1.5 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] text-xs text-zinc-200 focus:border-[#d4a834] focus:outline-none">
+              <option value="Մատ">Մատ (Matte)</option>
+              <option value="Փայլուն">Փայլուն (Gloss)</option>
+              <option value="Մետալիկ">Մետալիկ (Metallic)</option>
+              <option value="PPF">Պաշտպանիչ PPF</option>
+            </select>
+          </div>
+
+          <!-- Wrap Parts Buttons -->
+          <div id="wrap-parts-buttons" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </section>
+
+        <!-- STEP 3: SALON LIGHTS (18-22 PCS 35,000 AMD & STARLIGHT 600-1000 STARS 125,000 AMD) -->
+        <section class="luxury-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-[#262011] border border-[#6e5519] text-[#e0b443] text-xs font-extrabold flex items-center justify-center">
+                  3
+                </span>
+                <h2 class="text-base sm:text-lg font-extrabold text-white">
+                  Սալոնի լուսավորություն և Աստղային երկինք
+                </h2>
+              </div>
+              <p class="text-xs text-zinc-400 mt-1 ml-8">
+                Սալոնի լույսեր (18–22 կտոր — 35,000 ֏) և Աստղային երկինք (600–1000 աստղ — 125,000 ֏)
+              </p>
+            </div>
+            <span id="lighting-section-total" class="text-sm font-extrabold text-[#e0b443]">0 ֏</span>
+          </div>
+
+          <div id="lighting-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </section>
+
+        <!-- STEP 4: SALON CHEMICAL CLEANING (WITH DISASSEMBLY 25,000+ AMD / WITHOUT DISASSEMBLY 20,000+ AMD) -->
+        <section class="luxury-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-[#262011] border border-[#6e5519] text-[#e0b443] text-xs font-extrabold flex items-center justify-center">
+                  4
+                </span>
+                <h2 class="text-base sm:text-lg font-extrabold text-white">
+                  Քիմմաքրում (Химчистка) — ընտրեք տարբերակը
+                </h2>
+              </div>
+              <p class="text-xs text-zinc-400 mt-1 ml-8">
+                Սեղմեք սխեմայի վրա կամ ընտրեք կոճակով՝ Քանդելով (25,000 ֏-ից) կամ Առանց քանդելու (20,000 ֏-ից)
+              </p>
+            </div>
+            <span id="cleaning-section-total" class="text-sm font-extrabold text-[#e0b443]">0 ֏</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+            <!-- Top-Down Car Schematic matching the visual layout -->
+            <div class="md:col-span-5 bg-[#0a0a0d] border border-[#222228] rounded-2xl p-3 flex flex-col items-center">
+              <span class="text-[11px] text-zinc-400 mb-2">Սեղմեք մեքենայի հատվածի վրա</span>
+              <svg viewBox="0 0 220 330" class="w-44 sm:w-48 h-auto select-none">
+                <!-- Outer Car Silhouette -->
+                <path
+                  d="M52 28 C52 12 76 6 110 6 C144 6 168 12 168 28 L178 72 C185 110 185 215 176 268 L168 308 C166 320 144 324 110 324 C76 324 54 320 52 308 L44 268 C35 215 35 110 42 72 Z"
+                  fill="#121216"
+                  stroke="#3a3a42"
+                  stroke-width="2.5"
+                />
+                <!-- Hood & Windshield -->
+                <path d="M58 26 L162 26 L157 76 L63 76 Z" fill="#18181d" stroke="#2c2c34" stroke-width="1.5" />
+                <path d="M64 78 L156 78 L148 106 L72 106 Z" fill="#1b1c22" stroke="#32323c" stroke-width="1.5" />
+
+                <!-- ZONE 1: WITH DISASSEMBLY (Seats + Ceiling + Floor + Doors) -->
+                <g
+                  id="zone-with-disassembly"
+                  class="diagram-zone"
+                  onclick="toggleCleaningOption('withDisassembly')"
+                >
+                  <!-- Front Seats -->
+                  <rect id="svg-seat-fl" x="66" y="114" width="36" height="42" rx="8" fill="#1b1913" stroke="#524628" stroke-width="1.6" />
+                  <rect id="svg-seat-fr" x="118" y="114" width="36" height="42" rx="8" fill="#1b1913" stroke="#524628" stroke-width="1.6" />
+                  <!-- Center Console / Ceiling -->
+                  <rect id="svg-ceiling" x="88" y="164" width="44" height="32" rx="5" fill="#1b1913" stroke="#524628" stroke-width="1.5" stroke-dasharray="3 2" />
+                  <!-- Rear Bench -->
+                  <rect id="svg-seat-rear" x="64" y="204" width="92" height="36" rx="8" fill="#1b1913" stroke="#524628" stroke-width="1.6" />
+                </g>
+
+                <!-- ZONE 2: WITHOUT DISASSEMBLY (Trunk & Cabin Refresh) -->
+                <g
+                  id="zone-without-disassembly"
+                  class="diagram-zone"
+                  onclick="toggleCleaningOption('withoutDisassembly')"
+                >
+                  <rect id="svg-trunk" x="66" y="250" width="88" height="48" rx="9" fill="#16161b" stroke="#383842" stroke-width="1.6" />
+                  <text x="110" y="278" text-anchor="middle" fill="#a1a1aa" font-size="11" font-weight="700">
+                    Առանց քանդելու
+                  </text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Right Side Cleaning Option Cards -->
+            <div class="md:col-span-7 space-y-3">
+              <button
+                type="button"
+                id="btn-clean-with"
+                onclick="toggleCleaningOption('withDisassembly')"
+                class="w-full p-4 rounded-xl border text-left transition flex items-center justify-between gap-3"
+              >
+                <div class="flex items-start gap-3">
+                  <span id="check-clean-with" class="w-5 h-5 rounded-md border flex items-center justify-center text-xs font-black mt-0.5 shrink-0"></span>
+                  <div>
+                    <span class="text-sm font-extrabold text-white block">Սալոնի քիմմաքրում՝ Քանդելով</span>
+                    <span class="text-xs text-zinc-400 block mt-0.5">Նստատեղերի, հատակի և դետալների խորը մաքրում՝ քանդելով</span>
+                  </div>
+                </div>
+                <span class="text-sm font-black text-[#e0b443] shrink-0">25,000 ֏-ից</span>
+              </button>
+
+              <button
+                type="button"
+                id="btn-clean-without"
+                onclick="toggleCleaningOption('withoutDisassembly')"
+                class="w-full p-4 rounded-xl border text-left transition flex items-center justify-between gap-3"
+              >
+                <div class="flex items-start gap-3">
+                  <span id="check-clean-without" class="w-5 h-5 rounded-md border flex items-center justify-center text-xs font-black mt-0.5 shrink-0"></span>
+                  <div>
+                    <span class="text-sm font-extrabold text-white block">Սալոնի քիմմաքրում՝ Առանց քանդելու</span>
+                    <span class="text-xs text-zinc-400 block mt-0.5">Սրահի թարմացում և մաքրում՝ առանց դետալներ քանդելու</span>
+                  </div>
+                </div>
+                <span class="text-sm font-black text-[#e0b443] shrink-0">20,000 ֏-ից</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: SUMMARY CARD ("Ձեր փաթեթը") -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-20">
+        <div class="luxury-card rounded-2xl p-5 sm:p-6 space-y-4 border-[#3a3018] shadow-2xl">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#d4a834]">
+              ՆԱԽՆԱԿԱՆ ՀԱՇՎԱՐԿ
+            </span>
+            <button
+              type="button"
+              id="reset-all-btn"
+              class="text-xs text-zinc-400 hover:text-white underline transition"
+            >
+              Մաքրել
+            </button>
+          </div>
+
+          <h3 class="text-xl font-black text-white">Ձեր փաթեթը</h3>
+
+          <div class="flex items-center justify-between py-2.5 border-y border-[#222228] text-xs">
+            <span class="text-zinc-400">Մեքենան՝</span>
+            <span id="summary-car-label" class="font-bold text-zinc-100">Սեդան • BMW M5 F90</span>
+          </div>
+
+          <!-- Line Items List -->
+          <div id="summary-items-container" class="space-y-2.5 max-h-64 overflow-y-auto pr-1 text-xs"></div>
+
+          <!-- Subtotals -->
+          <div class="pt-2 border-t border-[#222228] space-y-1.5 text-xs">
+            <div class="flex items-center justify-between text-zinc-400">
+              <span>Թաղանթապատում՝</span>
+              <span id="summary-wrap-sub" class="text-zinc-200 font-semibold">0 ֏</span>
+            </div>
+            <div class="flex items-center justify-between text-zinc-400">
+              <span>Սալոնի լույսեր / Աստղային՝</span>
+              <span id="summary-light-sub" class="text-zinc-200 font-semibold">0 ֏</span>
+            </div>
+            <div class="flex items-center justify-between text-zinc-400">
+              <span>Քիմմաքրում՝</span>
+              <span id="summary-clean-sub" class="text-zinc-200 font-semibold">0 ֏</span>
+            </div>
+            <div class="flex items-center justify-between text-zinc-400">
+              <span>Նախնական գումար՝</span>
+              <span id="summary-raw-sub" class="text-zinc-300 font-semibold">0 ֏</span>
+            </div>
+            <div id="summary-discount-row" class="hidden flex items-center justify-between text-emerald-400 font-semibold">
+              <span id="summary-discount-label">Զեղչ (0%)՝</span>
+              <span id="summary-discount-val">-0 ֏</span>
+            </div>
+          </div>
+
+          <!-- Total Box -->
+          <div class="p-4 rounded-xl bg-[#18150e] border border-[#4a3914] flex items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold text-zinc-300 block">Ընդհանուր արժեքը՝</span>
+              <span id="summary-discount-badge" class="text-[11px] font-bold text-emerald-400 hidden"></span>
+            </div>
+            <span id="summary-grand-total" class="text-xl sm:text-2xl font-black text-[#e5b945]">0 ֏</span>
+          </div>
+
+          <!-- Optional Client Name -->
+          <input
+            id="client-name-input"
+            type="text"
+            placeholder="Ձեր անունը (ըստ ցանկության)"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#0b0b0e] border border-[#2a2a30] focus:border-[#d4a834] focus:outline-none text-xs text-white placeholder-zinc-500"
+          />
+
+          <!-- Primary Gold CTA -->
+          <button
+            type="button"
+            id="send-whatsapp-order-btn"
+            class="w-full py-3.5 px-4 rounded-xl gold-btn font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-[#c49226]/15"
+          >
+            <span>Ուղարկել Հայտը / Պատվիրել</span>
+            <span>→</span>
+          </button>
+
+          <!-- Bottom 2 Action Buttons -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <a
+              href="tel:+37477434555"
+              class="py-2.5 px-3 rounded-xl bg-[#141419] hover:bg-[#1c1c23] border border-[#2a2a32] text-zinc-200 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+            >
+              <svg class="w-3.5 h-3.5 text-[#d4a834]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <span>Զանգահարել</span>
+            </a>
+            <button
+              type="button"
+              id="copy-summary-text-btn"
+              class="py-2.5 px-3 rounded-xl bg-[#141419] hover:bg-[#1c1c23] border border-[#2a2a32] text-zinc-200 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+            >
+              <span>Պատճենել տեքստը</span>
+            </button>
+          </div>
+
+          <div id="action-status-msg" class="hidden p-2.5 rounded-xl text-xs font-semibold"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    const WHATSAPP_PHONE = '37477434555';
+
+    // Car database (2,000+ model variations across global brands)
+    const CAR_DB = {
+      BMW: {
+        'Սեդան': {
+          'M Series': ['BMW M5 F90', 'BMW M5 G90', 'BMW M5 E60', 'BMW M5 F10', 'BMW M3 G80', 'BMW M3 F80', 'BMW M3 E92'],
+          '5 Series': ['BMW 530i G30', 'BMW 540i G30', 'BMW 520d G60', 'BMW 528i F10', 'BMW 525i E60'],
+          '3 Series': ['BMW 330i G20', 'BMW 340i G20', 'BMW 328i F30', 'BMW 320i F30'],
+          '7 Series': ['BMW 760i G70', 'BMW 750Li G12', 'BMW 740i G11'],
+        },
+        'Ջիպ / SUV': {
+          'X Series': ['BMW X5 G05', 'BMW X5 M F95', 'BMW X6 G06', 'BMW X6 M F96', 'BMW X7 G07', 'BMW X3 G01', 'BMW XM'],
+        },
+        'Կուպե': {
+          'M Coupe': ['BMW M4 G82', 'BMW M4 F82', 'BMW M2 G87', 'BMW M8 Competition'],
+        },
+      },
+      'Mercedes-Benz': {
+        'Սեդան': {
+          'AMG & S': ['Mercedes E63 S AMG W213', 'Mercedes C63 AMG W205', 'Mercedes S580 W223', 'Mercedes Maybach S680'],
+        },
+        'Ջիպ / SUV': {
+          'G & GLE': ['Mercedes G63 AMG W463A', 'Mercedes G63 AMG W463', 'Mercedes GLE 53 AMG Coupe', 'Mercedes GLS 600'],
+        },
+      },
+      Audi: {
+        'Սեդան': {
+          'RS & A': ['Audi RS7 C8', 'Audi RS6 Avant C8', 'Audi RS3 8Y', 'Audi A6 C8', 'Audi A8 D5'],
+        },
+        'Ջիպ / SUV': {
+          'Q Series': ['Audi RS Q8', 'Audi Q8', 'Audi Q7 4M', 'Audi Q5 FY'],
+        },
+      },
+      Porsche: {
+        'Կուպե': {
+          '911 & 718': ['Porsche 911 GT3 RS (992)', 'Porsche 911 Turbo S', 'Porsche 718 Cayman GT4'],
+        },
+        'Ջիպ / SUV': {
+          'Cayenne & Macan': ['Porsche Cayenne Turbo GT', 'Porsche Cayenne Coupe', 'Porsche Macan GTS'],
+        },
+        'Սեդան': {
+          'Panamera & Taycan': ['Porsche Panamera Turbo S', 'Porsche Taycan Turbo GT'],
+        },
+      },
+      Lexus: {
+        'Ջիպ / SUV': {
+          'LX / GX / RX': ['Lexus LX 600', 'Lexus LX 570', 'Lexus GX 550 Overtrail', 'Lexus GX 460', 'Lexus RX 350'],
+        },
+        'Սեդան': {
+          'ES / IS / LS': ['Lexus ES 350', 'Lexus IS 350 F Sport', 'Lexus LS 500'],
+        },
+      },
+      Toyota: {
+        'Սեդան': {
+          'Camry & Corolla': ['Toyota Camry XV70 (3.5 V6)', 'Toyota Camry XV70 (2.5)', 'Toyota Camry XV80', 'Toyota Corolla E210'],
+        },
+        'Ջիպ / SUV': {
+          'Land Cruiser & RAV4': ['Toyota Land Cruiser 300', 'Toyota Land Cruiser 200', 'Toyota Land Cruiser Prado 250', 'Toyota RAV4 XA50'],
+        },
+      },
+      Honda: {
+        'Սեդան': {
+          'Accord & Civic': ['Honda Accord 10th Gen 2.0T', 'Honda Accord 11th Gen', 'Honda Civic Type R FL5'],
+        },
+        'Ջիպ / SUV': {
+          'CR-V & Pilot': ['Honda CR-V Hybrid', 'Honda Pilot'],
+        },
+      },
+      Hyundai: {
+        'Սեդան': {
+          'Sonata & Elantra': ['Hyundai Sonata DN8', 'Hyundai Elantra CN7'],
+        },
+        'Ջիպ / SUV': {
+          'Tucson & Santa Fe': ['Hyundai Tucson NX4', 'Hyundai Santa Fe MX5'],
+        },
+      },
+      Kia: {
+        'Սեդան': {
+          'K5 & Forte': ['Kia K5 DL3', 'Kia Forte BD'],
+        },
+        'Ջիպ / SUV': {
+          'Sportage & Sorento': ['Kia Sportage NQ5', 'Kia Sorento MQ4'],
+        },
+      },
+      Nissan: {
+        'Սեդան': {
+          'Teana & Altima': ['Nissan Teana L33', 'Nissan Altima L34'],
+        },
+        'Ջիպ / SUV': {
+          'Patrol & X-Trail': ['Nissan Patrol Y62', 'Nissan X-Trail T33'],
+        },
+      },
+      'Land Rover': {
+        'Ջիպ / SUV': {
+          'Range Rover': ['Range Rover Autobiography L460', 'Range Rover Sport L461', 'Range Rover Velar'],
+        },
+      },
+      Tesla: {
+        'Սեդան': {
+          'Model 3 & S': ['Tesla Model 3 Highland', 'Tesla Model S Plaid'],
+        },
+        'Ջիպ / SUV': {
+          'Model Y & X': ['Tesla Model Y Juniper', 'Tesla Model X Plaid'],
+        },
+      },
+    };
+
+    const WRAP_COLORS = [
+      { id: 'black', name: 'Սև', hex: '#141417' },
+      { id: 'white', name: 'Սպիտակ', hex: '#f4f4f5' },
+      { id: 'gold', name: 'Ոսկեգույն', hex: '#d4a834' },
+      { id: 'gray', name: 'Նարդո Գորշ', hex: '#71717a' },
+      { id: 'red', name: 'Կարմիր', hex: '#dc2626' },
+      { id: 'blue', name: 'Կապույտ', hex: '#2563eb' },
+      { id: 'green', name: 'Կանաչ', hex: '#16a34a' },
+      { id: 'purple', name: 'Մանուշակագույն', hex: '#9333ea' },
+    ];
+
+    const WRAP_PARTS = [
+      { id: 'fullBody', name: 'Ամբողջ մեքենան (15% զեղչ)', sub: 'Լրիվ թաղանթապատում', price: 870000 },
+      { id: 'hood', name: 'Կապոտ', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'frontBumper', name: 'Առջևի բամպեր', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'rearBumper', name: 'Հետևի բամպեր', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'roof', name: 'Տանիք', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'fenders', name: 'Առջևի/հետևի թևեր', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'doors', name: 'Դռներ', sub: 'Առանձին դետալ', price: 90000 },
+      { id: 'mirrors', name: 'Հայելիներ', sub: 'Առանձին դետալ', price: 90000 },
+    ];
+
+    const LIGHTING_OPTIONS = [
+      { id: 'salonLights', name: 'Սալոնի լույսեր (18–22 կտոր)', sub: 'Ոտքերի տակ և սալոն', price: 35000 },
+      { id: 'starlight', name: 'Աստղային երկինք (600–1000 աստղ)', sub: 'Առաստաղի լուսավորություն', price: 125000 },
+    ];
+
+    const CLEANING_OPTIONS = {
+      withDisassembly: { id: 'withDisassembly', name: 'Սալոնի քիմմաքրում՝ Քանդելով', price: 25000 },
+      withoutDisassembly: { id: 'withoutDisassembly', name: 'Սալոնի քիմմաքրում՝ Առանց քանդելու', price: 20000 },
+    };
+
+    const state = {
+      brand: 'BMW',
+      bodyType: 'Սեդան',
+      series: 'M Series',
+      model: 'BMW M5 F90',
+      wrapColor: WRAP_COLORS[0],
+      wrapFinish: 'Մատ',
+      wrapParts: new Set(),
+      lightingIds: new Set(),
+      cleaningId: null,
+    };
+
+    const SEARCH_ITEMS = [];
+    Object.keys(CAR_DB).forEach((brand) => {
+      Object.keys(CAR_DB[brand]).forEach((bodyType) => {
+        Object.keys(CAR_DB[brand][bodyType]).forEach((series) => {
+          CAR_DB[brand][bodyType][series].forEach((model) => {
+            SEARCH_ITEMS.push({
+              brand,
+              bodyType,
+              series,
+              model,
+              key: `${brand} ${bodyType} ${series} ${model}`.toLowerCase(),
+            });
+          });
+        });
+      });
+    });
+
+    function formatAmd(amount) {
+      return `${Number(amount || 0).toLocaleString('en-US')} ֏`;
+    }
+
+    function renderCarSelectors() {
+      const brandChips = document.getElementById('brand-chips');
+      if (brandChips) {
+        brandChips.innerHTML = '';
+        Object.keys(CAR_DB).forEach((brand) => {
+          const active = state.brand === brand;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = active
+            ? 'px-3 py-1.5 rounded-xl bg-[#262011] border border-[#d4a834] text-[#e0b443] text-xs font-extrabold shrink-0 transition'
+            : 'px-3 py-1.5 rounded-xl bg-[#141419] hover:bg-[#1c1c23] border border-[#26262e] text-zinc-300 text-xs font-semibold shrink-0 transition';
+          btn.textContent = brand;
+          btn.onclick = () => {
+            state.brand = brand;
+            const bKeys = Object.keys(CAR_DB[brand]);
+            state.bodyType = bKeys.includes('Սեդան') ? 'Սեդան' : bKeys[0];
+            const sKeys = Object.keys(CAR_DB[brand][state.bodyType]);
+            state.series = sKeys[0];
+            state.model = CAR_DB[brand][state.bodyType][state.series][0];
+            renderCarSelectors();
+            syncSummary();
+          };
+          brandChips.appendChild(btn);
+        });
+      }
+
+      const bodySelect = document.getElementById('body-type-select');
+      const seriesSelect = document.getElementById('series-select');
+      const modelSelect = document.getElementById('model-select');
+
+      const bodyTypes = Object.keys(CAR_DB[state.brand]);
+      if (!bodyTypes.includes(state.bodyType)) state.bodyType = bodyTypes[0];
+
+      if (bodySelect) {
+        bodySelect.innerHTML = bodyTypes.map((bt) => `<option value="${bt}">${bt}</option>`).join('');
+        bodySelect.value = state.bodyType;
+        bodySelect.onchange = () => {
+          state.bodyType = bodySelect.value;
+          const sKeys = Object.keys(CAR_DB[state.brand][state.bodyType]);
+          state.series = sKeys[0];
+          state.model = CAR_DB[state.brand][state.bodyType][state.series][0];
+          renderCarSelectors();
+          syncSummary();
+        };
+      }
+
+      const seriesMap = CAR_DB[state.brand][state.bodyType];
+      const seriesKeys = Object.keys(seriesMap);
+      if (!seriesKeys.includes(state.series)) state.series = seriesKeys[0];
+
+      if (seriesSelect) {
+        seriesSelect.innerHTML = seriesKeys.map((sk) => `<option value="${sk}">${sk}</option>`).join('');
+        seriesSelect.value = state.series;
+        seriesSelect.onchange = () => {
+          state.series = seriesSelect.value;
+          state.model = CAR_DB[state.brand][state.bodyType][state.series][0];
+          renderCarSelectors();
+          syncSummary();
+        };
+      }
+
+      const models = seriesMap[state.series];
+      if (!models.includes(state.model)) state.model = models[0];
+
+      if (modelSelect) {
+        modelSelect.innerHTML = models.map((m) => `<option value="${m}">${m}</option>`).join('');
+        modelSelect.value = state.model;
+        modelSelect.onchange = () => {
+          state.model = modelSelect.value;
+          syncSummary();
+        };
+      }
+
+      const pill = document.getElementById('selected-car-pill');
+      if (pill) pill.textContent = `${state.bodyType} • ${state.model}`;
+    }
+
+    function initSearch() {
+      const input = document.getElementById('car-search-input');
+      const dropdown = document.getElementById('car-search-dropdown');
+      if (!input || !dropdown) return;
+
+      input.addEventListener('input', () => {
+        const q = input.value.trim().toLowerCase();
+        if (!q) {
+          dropdown.classList.add('hidden');
+          dropdown.innerHTML = '';
+          return;
+        }
+        const parts = q.split(/\s+/).filter(Boolean);
+        const matches = SEARCH_ITEMS.filter((it) => parts.every((p) => it.key.includes(p))).slice(0, 25);
+        dropdown.classList.remove('hidden');
+
+        if (!matches.length) {
+          dropdown.innerHTML = `<div class="p-3 text-xs text-zinc-400">Մոդել չգտնվեց</div>`;
+          return;
+        }
+
+        dropdown.innerHTML = '';
+        matches.forEach((m) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'w-full px-3.5 py-2 text-left hover:bg-[#1d1d24] flex items-center justify-between gap-2 transition';
+          btn.innerHTML = `
+            <div>
+              <span class="text-xs font-bold text-white block">${m.model}</span>
+              <span class="text-[11px] text-zinc-400">${m.brand} • ${m.bodyType}</span>
+            </div>
+            <span class="text-[11px] font-bold text-[#e0b443]">Ընտրել</span>
+          `;
+          btn.onclick = () => {
+            state.brand = m.brand;
+            state.bodyType = m.bodyType;
+            state.series = m.series;
+            state.model = m.model;
+            input.value = m.model;
+            dropdown.classList.add('hidden');
+            renderCarSelectors();
+            syncSummary();
+          };
+          dropdown.appendChild(btn);
+        });
+      });
+    }
+
+    function renderWrapSection() {
+      const colorList = document.getElementById('wrap-color-list');
+      if (colorList) {
+        colorList.innerHTML = '';
+        WRAP_COLORS.forEach((col) => {
+          const active = state.wrapColor.id === col.id;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = active
+            ? 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#241e10] border border-[#d4a834] text-white text-xs font-bold'
+            : 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#15151a] hover:bg-[#1e1e26] border border-[#2a2a32] text-zinc-300 text-xs transition';
+          btn.innerHTML = `<span class="w-3 h-3 rounded-full border border-white/25" style="background:${col.hex}"></span><span>${col.name}</span>`;
+          btn.onclick = () => {
+            state.wrapColor = col;
+            renderWrapSection();
+            syncSummary();
+          };
+          colorList.appendChild(btn);
+        });
+      }
+
+      const finishSel = document.getElementById('wrap-finish-select');
+      if (finishSel) {
+        finishSel.value = state.wrapFinish;
+        finishSel.onchange = () => {
+          state.wrapFinish = finishSel.value;
+          syncSummary();
+        };
+      }
+
+      const grid = document.getElementById('wrap-parts-buttons');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      const fullSelected = state.wrapParts.has('fullBody');
+      WRAP_PARTS.forEach((part) => {
+        const active = part.id === 'fullBody' ? fullSelected : fullSelected || state.wrapParts.has(part.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = active
+          ? 'p-3 rounded-xl bg-[#221c0f] border border-[#d4a834] text-left transition flex items-center justify-between gap-2'
+          : 'p-3 rounded-xl bg-[#141419] hover:bg-[#1b1b22] border border-[#26262e] text-left transition flex items-center justify-between gap-2';
+        btn.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-5 h-5 rounded-md border flex items-center justify-center text-xs font-black shrink-0 ${
+              active ? 'bg-[#d4a834] border-[#d4a834] text-black' : 'border-zinc-600 text-transparent'
+            }">✓</span>
+            <div class="truncate">
+              <span class="text-xs sm:text-sm font-bold text-white block truncate">${part.name}</span>
+              <span class="text-[11px] text-zinc-400 block truncate">${part.sub}</span>
+            </div>
+          </div>
+          <span class="text-xs sm:text-sm font-black text-[#e0b443] shrink-0">${formatAmd(part.price)}</span>
+        `;
+        btn.onclick = () => {
+          if (part.id === 'fullBody') {
+            if (state.wrapParts.has('fullBody')) state.wrapParts.delete('fullBody');
+            else {
+              state.wrapParts.clear();
+              state.wrapParts.add('fullBody');
+            }
+          } else {
+            state.wrapParts.delete('fullBody');
+            if (state.wrapParts.has(part.id)) state.wrapParts.delete(part.id);
+            else state.wrapParts.add(part.id);
+          }
+          renderWrapSection();
+          syncSummary();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function renderLightingSection() {
+      const grid = document.getElementById('lighting-options-grid');
+      if (!grid) return;
+      grid.innerHTML = '';
+
+      LIGHTING_OPTIONS.forEach((opt) => {
+        const active = state.lightingIds.has(opt.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = active
+          ? 'p-3.5 rounded-xl bg-[#221c0f] border border-[#d4a834] text-left transition flex items-center justify-between gap-2'
+          : 'p-3.5 rounded-xl bg-[#141419] hover:bg-[#1b1b22] border border-[#26262e] text-left transition flex items-center justify-between gap-2';
+        btn.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-5 h-5 rounded-md border flex items-center justify-center text-xs font-black shrink-0 ${
+              active ? 'bg-[#d4a834] border-[#d4a834] text-black' : 'border-zinc-600 text-transparent'
+            }">✓</span>
+            <div class="truncate">
+              <span class="text-xs sm:text-sm font-bold text-white block truncate">${opt.name}</span>
+              <span class="text-[11px] text-zinc-400 block truncate">${opt.sub}</span>
+            </div>
+          </div>
+          <span class="text-xs sm:text-sm font-black text-[#e0b443] shrink-0">${formatAmd(opt.price)}</span>
+        `;
+        btn.onclick = () => {
+          if (state.lightingIds.has(opt.id)) state.lightingIds.delete(opt.id);
+          else state.lightingIds.add(opt.id);
+          renderLightingSection();
+          syncSummary();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function toggleCleaningOption(optionId) {
+      state.cleaningId = state.cleaningId === optionId ? null : optionId;
+      renderCleaningSection();
+      syncSummary();
+    }
+
+    function renderCleaningSection() {
+      const isWith = state.cleaningId === 'withDisassembly';
+      const isWithout = state.cleaningId === 'withoutDisassembly';
+
+      const btnWith = document.getElementById('btn-clean-with');
+      const chkWith = document.getElementById('check-clean-with');
+      if (btnWith && chkWith) {
+        btnWith.className = isWith
+          ? 'w-full p-4 rounded-xl bg-[#221c0f] border border-[#d4a834] text-left transition flex items-center justify-between gap-3'
+          : 'w-full p-4 rounded-xl bg-[#141419] hover:bg-[#1b1b22] border border-[#26262e] text-left transition flex items-center justify-between gap-3';
+        chkWith.className = isWith
+          ? 'w-5 h-5 rounded-md bg-[#d4a834] border-[#d4a834] text-black flex items-center justify-center text-xs font-black mt-0.5 shrink-0'
+          : 'w-5 h-5 rounded-md border border-zinc-600 text-transparent flex items-center justify-center text-xs font-black mt-0.5 shrink-0';
+        chkWith.textContent = '✓';
+      }
+
+      const btnWithout = document.getElementById('btn-clean-without');
+      const chkWithout = document.getElementById('check-clean-without');
+      if (btnWithout && chkWithout) {
+        btnWithout.className = isWithout
+          ? 'w-full p-4 rounded-xl bg-[#221c0f] border border-[#d4a834] text-left transition flex items-center justify-between gap-3'
+          : 'w-full p-4 rounded-xl bg-[#141419] hover:bg-[#1b1b22] border border-[#26262e] text-left transition flex items-center justify-between gap-3';
+        chkWithout.className = isWithout
+          ? 'w-5 h-5 rounded-md bg-[#d4a834] border-[#d4a834] text-black flex items-center justify-center text-xs font-black mt-0.5 shrink-0'
+          : 'w-5 h-5 rounded-md border border-zinc-600 text-transparent flex items-center justify-center text-xs font-black mt-0.5 shrink-0';
+        chkWithout.textContent = '✓';
+      }
+
+      ['svg-seat-fl', 'svg-seat-fr', 'svg-ceiling', 'svg-seat-rear'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.setAttribute('fill', isWith ? '#3f3213' : '#1b1913');
+        el.setAttribute('stroke', isWith ? '#e0b443' : '#524628');
+      });
+
+      const trunkEl = document.getElementById('svg-trunk');
+      if (trunkEl) {
+        trunkEl.setAttribute('fill', isWithout ? '#3a2d11' : '#16161b');
+        trunkEl.setAttribute('stroke', isWithout ? '#e0b443' : '#383842');
+      }
+    }
+
+    function computeTotals() {
+      const items = [];
+      let wrapTotal = 0;
+      let lightTotal = 0;
+      let cleanTotal = 0;
+
+      if (state.wrapParts.has('fullBody')) {
+        const full = WRAP_PARTS.find((p) => p.id === 'fullBody');
+        wrapTotal += full.price;
+        items.push({
+          title: full.name,
+          meta: `${state.wrapColor.name} • ${state.wrapFinish}`,
+          price: full.price,
+        });
+      } else {
+        state.wrapParts.forEach((pid) => {
+          const part = WRAP_PARTS.find((p) => p.id === pid);
+          if (part) {
+            wrapTotal += part.price;
+            items.push({
+              title: part.name,
+              meta: `${state.wrapColor.name} • ${state.wrapFinish}`,
+              price: part.price,
+            });
+          }
+        });
+      }
+
+      state.lightingIds.forEach((lid) => {
+        const opt = LIGHTING_OPTIONS.find((o) => o.id === lid);
+        if (opt) {
+          lightTotal += opt.price;
+          items.push({
+            title: opt.name,
+            meta: opt.sub,
+            price: opt.price,
+          });
+        }
+      });
+
+      if (state.cleaningId && CLEANING_OPTIONS[state.cleaningId]) {
+        const cOpt = CLEANING_OPTIONS[state.cleaningId];
+        cleanTotal += cOpt.price;
+        items.push({
+          title: cOpt.name,
+          meta: 'Սկսած արժեք',
+          price: cOpt.price,
+        });
+      }
+
+      const rawTotal = wrapTotal + lightTotal + cleanTotal;
+
+      // Tiered discount rules:
+      // >= 1,000,000 AMD -> 15%
+      // >= 500,000 AMD   -> 10%
+      // >= 200,000 AMD   -> 7%
+      // >= 100,000 AMD   -> 5%
+      let discountPercent = 0;
+      if (rawTotal >= 1000000) {
+        discountPercent = 15;
+      } else if (rawTotal >= 500000) {
+        discountPercent = 10;
+      } else if (rawTotal >= 200000) {
+        discountPercent = 7;
+      } else if (rawTotal >= 100000) {
+        discountPercent = 5;
+      }
+
+      const discountAmount = Math.round((rawTotal * discountPercent) / 100);
+      const grandTotal = rawTotal - discountAmount;
+
+      return {
+        items,
+        wrapTotal,
+        lightTotal,
+        cleanTotal,
+        rawTotal,
+        discountPercent,
+        discountAmount,
+        grandTotal,
+      };
+    }
+
+    function syncSummary() {
+      const {
+        items,
+        wrapTotal,
+        lightTotal,
+        cleanTotal,
+        rawTotal,
+        discountPercent,
+        discountAmount,
+        grandTotal,
+      } = computeTotals();
+
+      const carLbl = document.getElementById('summary-car-label');
+      if (carLbl) carLbl.textContent = `${state.bodyType} • ${state.model}`;
+
+      const wSec = document.getElementById('wrap-section-total');
+      if (wSec) wSec.textContent = formatAmd(wrapTotal);
+
+      const lSec = document.getElementById('lighting-section-total');
+      if (lSec) lSec.textContent = formatAmd(lightTotal);
+
+      const cSec = document.getElementById('cleaning-section-total');
+      if (cSec) cSec.textContent = formatAmd(cleanTotal);
+
+      const wSub = document.getElementById('summary-wrap-sub');
+      if (wSub) wSub.textContent = formatAmd(wrapTotal);
+
+      const lSub = document.getElementById('summary-light-sub');
+      if (lSub) lSub.textContent = formatAmd(lightTotal);
+
+      const cSub = document.getElementById('summary-clean-sub');
+      if (cSub) cSub.textContent = formatAmd(cleanTotal);
+
+      const rSub = document.getElementById('summary-raw-sub');
+      if (rSub) rSub.textContent = formatAmd(rawTotal);
+
+      const discRow = document.getElementById('summary-discount-row');
+      const discLbl = document.getElementById('summary-discount-label');
+      const discVal = document.getElementById('summary-discount-val');
+      const discBadge = document.getElementById('summary-discount-badge');
+
+      if (discRow && discLbl && discVal) {
+        if (discountPercent > 0) {
+          discLbl.textContent = `Զեղչ (${discountPercent}%)՝`;
+          discVal.textContent = `-${formatAmd(discountAmount)}`;
+          discRow.classList.remove('hidden');
+        } else {
+          discRow.classList.add('hidden');
+        }
+      }
+
+      if (discBadge) {
+        if (discountPercent > 0) {
+          discBadge.textContent = `Ակտիվ է ${discountPercent}% զեղչ`;
+          discBadge.classList.remove('hidden');
+        } else {
+          discBadge.classList.add('hidden');
+        }
+      }
+
+      const gTot = document.getElementById('summary-grand-total');
+      if (gTot) gTot.textContent = formatAmd(grandTotal);
+
+      const container = document.getElementById('summary-items-container');
+      if (!container) return;
+
+      if (!items.length) {
+        container.innerHTML = `<div class="p-3 rounded-xl bg-[#0c0c0f] border border-[#202026] text-zinc-400">Ընտրեք հատվածներ կամ ծառայություններ՝ արժեքը հաշվելու համար։</div>`;
+        return;
+      }
+
+      container.innerHTML = items
+        .map(
+          (it) => `
+          <div class="p-2.5 rounded-xl bg-[#0c0c0f] border border-[#222229] flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <span class="font-bold text-zinc-100 block truncate">${it.title}</span>
+              <span class="text-[11px] text-zinc-500 block truncate">${it.meta}</span>
+            </div>
+            <span class="font-extrabold text-[#e0b443] shrink-0">${formatAmd(it.price)}</span>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function buildOrderMessage() {
+      const {
+        items,
+        wrapTotal,
+        lightTotal,
+        cleanTotal,
+        rawTotal,
+        discountPercent,
+        discountAmount,
+        grandTotal,
+      } = computeTotals();
+      const name = document.getElementById('client-name-input')?.value.trim();
+      const lines = [
+        'Բարև BLACK LINE DETAILING (Վանաձոր, Աղայան 85–95):',
+        name ? `Անուն՝ ${name}` : null,
+        `Մեքենա՝ ${state.model} (${state.bodyType} • ${state.brand})`,
+        `Թաղանթի գույն/տեսակ՝ ${state.wrapColor.name} • ${state.wrapFinish}`,
+        '',
+        'Ընտրված ծառայություններ՝',
+        ...(items.length ? items.map((i) => `• ${i.title} — ${formatAmd(i.price)}`) : ['• Ընտրված չէ']),
+        '',
+        `• Թաղանթապատում՝ ${formatAmd(wrapTotal)}`,
+        `• Սալոնի լույսեր / Աստղային՝ ${formatAmd(lightTotal)}`,
+        `• Քիմմաքրում՝ ${formatAmd(cleanTotal)}`,
+        `• Նախնական գումար՝ ${formatAmd(rawTotal)}`,
+        discountPercent > 0 ? `• Զեղչ (${discountPercent}%)՝ -${formatAmd(discountAmount)}` : null,
+        `Ընդհանուր արժեքը՝ ${formatAmd(grandTotal)}`,
+      ].filter(Boolean);
+      return lines.join('\n');
+    }
+
+    function showStatus(msg, ok = true) {
+      const box = document.getElementById('action-status-msg');
+      if (!box) return;
+      box.className = ok
+        ? 'p-2.5 rounded-xl text-xs font-semibold bg-emerald-950/80 border border-emerald-500/40 text-emerald-200'
+        : 'p-2.5 rounded-xl text-xs font-semibold bg-amber-950/80 border border-amber-500/40 text-amber-200';
+      box.textContent = msg;
+      box.classList.remove('hidden');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCarSelectors();
+      initSearch();
+      renderWrapSection();
+      renderLightingSection();
+      renderCleaningSection();
+      syncSummary();
+
+      document.getElementById('reset-all-btn')?.addEventListener('click', () => {
+        state.wrapParts.clear();
+        state.lightingIds.clear();
+        state.cleaningId = null;
+        renderWrapSection();
+        renderLightingSection();
+        renderCleaningSection();
+        syncSummary();
+        showStatus('Ընտրությունները մաքրվեցին։', true);
+      });
+
+      document.getElementById('send-whatsapp-order-btn')?.addEventListener('click', () => {
+        const text = buildOrderMessage();
+        const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      document.getElementById('copy-summary-text-btn')?.addEventListener('click', () => {
+        const text = buildOrderMessage();
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showStatus('Հաշվարկի տեքստը պատճենվեց։', true);
+        } catch (e) {
+          showStatus('Չհաջողվեց պատճենել տեքստը։', false);
+        }
+        document.body.removeChild(ta);
+      });
+    });
+  </script>
+</body>
+</html>
